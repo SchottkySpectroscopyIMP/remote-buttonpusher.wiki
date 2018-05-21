@@ -18,7 +18,7 @@ After selecting the mechanism, next is to connect the driver, a step motor in th
 
 <div>
 <img src="https://raw.githubusercontent.com/SchottkySpectroscopyIMP/remote-buttonpusher/master/wiki-pic/buttonPusher_bb.png" alt="bb" height="240"  width="320" style="vertical-align:middle;">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/SchottkySpectroscopyIMP/remote-buttonpusher/master/wiki-pic/buttonPusher_schem.png" alt="schem" height="240" width="320" style="vertical-align:middle;">
 </div>
 
@@ -44,7 +44,7 @@ Normal mode
 Debug mode
 - free mode: to calibrate the rod's starting point (the rod moves with the input steps in the selected direction) <br/>
 p.s. in this mode the normal modes are disabled<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 using `ctrl-h` to hide or show this mode
 
 <div>
@@ -57,6 +57,6 @@ using `ctrl-h` to hide or show this mode
 
 <div>
 <img src="https://raw.githubusercontent.com/SchottkySpectroscopyIMP/remote-buttonpusher/master/wiki-pic/buttonPusher.gif" alt="camStep" height="240"  width="320" style="vertical-align:middle;">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/SchottkySpectroscopyIMP/remote-buttonpusher/master/wiki-pic/buttonPusher_cam.JPG" alt="buttonPusher" height="240" width="320" style="vertical-align:middle;">
 </div>

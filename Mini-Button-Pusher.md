@@ -56,7 +56,7 @@ using `ctrl-h` to hide or show this mode
 ## All Finished!
 
 <div>
-<img src="https://raw.githubusercontent.com/SchottkySpectroscopyIMP/remote-buttonpusher/master/wiki-pic/buttonPusher.gif" alt="camStep" style="vertical-align:middle;">
+<img src="https://raw.githubusercontent.com/SchottkySpectroscopyIMP/remote-buttonpusher/master/wiki-pic/buttonPusher.gif" alt="camStep" height="300" width="200" style="vertical-align:middle;">
 &nbsp;&nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/SchottkySpectroscopyIMP/remote-buttonpusher/master/wiki-pic/buttonPusher_cam.JPG" alt="buttonPusher" height="300" width="360" style="vertical-align:middle;">
 </div>

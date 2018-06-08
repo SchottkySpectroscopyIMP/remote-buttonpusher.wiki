@@ -35,7 +35,7 @@ python3 /path/to/file/buttonPusher_Slave.py &
 ```
 
 ## Control Mode
-The main use for the button pusher is to shutdown or boot the IQ recorder, which always needs 0.5 seconds staying for pressing. If the IQ recorder suddenly comes to a screeching halt or a OS freezing, the pusher will need 2 seconds to let the power off. 
+The main use for the button pusher is to shutdown or boot the IQ recorder, which always needs 0.5 seconds staying for pressing. If the IQ recorder suddenly comes to a screeching halt or a OS freezing, the pusher will need 6 seconds to let the power off. 
 
 Normal mode
 - Short press: to shutdown or boot the IQ recorder (the rod moves forward to press the button, waits for 0.5 seconds and then moves back to the starting point)

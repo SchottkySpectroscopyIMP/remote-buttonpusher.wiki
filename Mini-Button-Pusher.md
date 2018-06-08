@@ -39,7 +39,7 @@ The main use for the button pusher is to shutdown or boot the IQ recorder, which
 
 Normal mode
 - Short press: to shutdown or boot the IQ recorder (the rod moves forward to press the button, waits for 0.5 seconds and then moves back to the starting point)
-- Long press: to shutdown the IQ recorder under the freezing status (the rod moves forward to press the button, waits for 2 seconds and then moves back to the starting point)
+- Long press: to shutdown the IQ recorder under the freezing status (the rod moves forward to press the button, waits for 6 seconds and then moves back to the starting point)
 
 Debug mode
 - free mode: to calibrate the rod's starting point (the rod moves with the input steps in the selected direction) <br/>
